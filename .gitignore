@@ -1,0 +1,16 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db

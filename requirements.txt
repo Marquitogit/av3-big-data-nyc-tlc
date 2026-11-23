@@ -1,0 +1,10 @@
+# Dependências do Projeto - AV3: Análises de Negócios com Uso de Big Data
+# Ambiente validado em Python 3.14.6 (Windows 64-bit)
+pandas==3.0.6
+numpy==2.5.3
+pyarrow==26.0.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+fpdf2==2.8.7
+pillow==12.3.0

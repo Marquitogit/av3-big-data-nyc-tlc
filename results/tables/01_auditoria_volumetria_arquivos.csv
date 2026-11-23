@@ -1,0 +1,8 @@
+﻿Arquivo,Mês_Referência,Registros,Variáveis_Originais,Tamanho_Disco_KB,Tamanho_Disco_MB,Memória_RAM_MB,URL_Fonte_Oficial
+green_tripdata_2024-01.parquet,2024-01,56551,20,1330.36,1.2992,10.91,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-01.parquet
+green_tripdata_2024-02.parquet,2024-02,53577,20,1253.72,1.2243,10.34,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-02.parquet
+green_tripdata_2024-03.parquet,2024-03,57457,20,1340.21,1.3088,11.09,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-03.parquet
+green_tripdata_2024-04.parquet,2024-04,56471,20,1314.94,1.2841,10.9,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-04.parquet
+green_tripdata_2024-05.parquet,2024-05,61003,20,1419.84,1.3866,11.77,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-05.parquet
+green_tripdata_2024-06.parquet,2024-06,54748,20,1295.11,1.2648,10.56,https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-06.parquet
+TOTAL_CONSOLIDADO (6 arquivos .parquet),2024-01 a 2024-06,339807,20,7954.17,7.7677,102.71,https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
