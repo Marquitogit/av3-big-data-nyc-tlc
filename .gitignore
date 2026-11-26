@@ -11,6 +11,9 @@ env/
 # Checkpoints Jupyter
 .ipynb_checkpoints/
 
+# Arquivos locais de apoio / roteiro de gravação
+*Roteiro*
+
 # Arquivos temporários do sistema operacional
 .DS_Store
 Thumbs.db
