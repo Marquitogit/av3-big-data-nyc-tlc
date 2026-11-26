@@ -2,7 +2,7 @@
 02_limpeza_preparacao.py
 ------------------------
 Trabalho Avaliativo AV3 - Análises de Negócios com Uso de Big Data
-Autor: Marcos Henrique Silva Castro dos Santos
+Integrantes: Marcos Henrique Silva Castro dos Santos | Henrique Bastos Gomes | Marcelo Bastos Gomes
 
 Etapa 2: Limpeza, Tratamento de Problemas Reais de Qualidade, Engenharia de Atributos
 e Avaliação Quantitativa da Necessidade de Normalização/Padronização.

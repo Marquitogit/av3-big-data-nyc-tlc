@@ -14,7 +14,7 @@ from pathlib import Path
 from fpdf import FPDF
 
 # ==============================================================================
-# CONFIGURAÇÃO DO AUTOR E LINKS DE ENTREGA
+# CONFIGURAÇÃO DA EQUIPE E LINKS DE ENTREGA
 # ==============================================================================
 CONFIG_EQUIPE = {
     "titulo_projeto": (
@@ -23,7 +23,11 @@ CONFIG_EQUIPE = {
     ),
     "disciplina": "Análises de Negócios com Uso de Big Data — Trabalho Avaliativo AV3",
     "data_entrega": "Novembro / Dezembro de 2026",
-    "autor": "Marcos Henrique Silva Castro dos Santos",
+    "integrantes": [
+        "1. Marcos Henrique Silva Castro dos Santos",
+        "2. Henrique Bastos Gomes",
+        "3. Marcelo Bastos Gomes",
+    ],
     "link_github": "https://github.com/Marquitogit/av3-big-data-nyc-tlc",
     "link_video": "https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI",
     "link_dataset": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
@@ -58,12 +62,12 @@ class RelatorioAV3PDF(FPDF):
     def header(self) -> None:
         if self.page_no() == 1:
             return
-        self.set_font(self.font_family_main, "I", 8.2)
+        self.set_font(self.font_family_main, "I", 8.0)
         self.set_text_color(95, 95, 95)
         self.cell(
             0,
             5.5,
-            "Trabalho Avaliativo AV3 — Análises de Negócios com Uso de Big Data | Marcos Henrique Silva Castro dos Santos",
+            "Trabalho Avaliativo AV3 — Análises de Negócios com Uso de Big Data | Marcos Santos, Henrique Gomes e Marcelo Gomes",
             align="L",
         )
         self.ln(5.5)
@@ -199,41 +203,42 @@ def build_pdf() -> Path:
     pdf.set_y(49)
     pdf.set_fill_color(244, 247, 250)
     pdf.set_draw_color(190, 205, 220)
-    pdf.rect(15, 48, 180, 25, style="DF")
+    pdf.rect(15, 48, 180, 30, style="DF")
 
-    pdf.set_xy(18, 50)
-    pdf.set_font(pdf.font_family_main, "B", 9.4)
+    pdf.set_xy(18, 49.8)
+    pdf.set_font(pdf.font_family_main, "B", 9.2)
     pdf.set_text_color(24, 58, 90)
-    pdf.write(5.0, "Autor / Integrante Responsável: ")
-    pdf.set_font(pdf.font_family_main, "B", 9.6)
+    pdf.cell(0, 4.8, "Integrantes do Grupo:", new_x="LMARGIN", new_y="NEXT")
+    pdf.set_x(18)
+    pdf.set_font(pdf.font_family_main, "B", 8.9)
     pdf.set_text_color(20, 20, 20)
-    pdf.write(5.0, CONFIG_EQUIPE["autor"] + "\n")
+    pdf.cell(0, 4.8, "  " + "   |   ".join(CONFIG_EQUIPE["integrantes"]), new_x="LMARGIN", new_y="NEXT")
 
     pdf.set_x(18)
-    pdf.set_font(pdf.font_family_main, "B", 9.1)
+    pdf.set_font(pdf.font_family_main, "B", 9.0)
     pdf.set_text_color(24, 58, 90)
-    pdf.write(5.0, "Repositório no GitHub (Link Clicável): ")
-    pdf.set_font(pdf.font_family_main, "U", 9.1)
+    pdf.write(4.8, "Repositório no GitHub (Link Clicável): ")
+    pdf.set_font(pdf.font_family_main, "U", 9.0)
     pdf.set_text_color(0, 86, 179)
-    pdf.write(5.0, CONFIG_EQUIPE["link_github"] + "\n", link=CONFIG_EQUIPE["link_github"])
+    pdf.write(4.8, CONFIG_EQUIPE["link_github"] + "\n", link=CONFIG_EQUIPE["link_github"])
 
     pdf.set_x(18)
-    pdf.set_font(pdf.font_family_main, "B", 9.1)
+    pdf.set_font(pdf.font_family_main, "B", 9.0)
     pdf.set_text_color(24, 58, 90)
-    pdf.write(5.0, "Vídeo de Apresentação (Link Clicável): ")
-    pdf.set_font(pdf.font_family_main, "U", 9.1)
+    pdf.write(4.8, "Vídeo de Apresentação (Link Clicável): ")
+    pdf.set_font(pdf.font_family_main, "U", 9.0)
     pdf.set_text_color(0, 86, 179)
-    pdf.write(5.0, CONFIG_EQUIPE["link_video"] + "\n", link=CONFIG_EQUIPE["link_video"])
+    pdf.write(4.8, CONFIG_EQUIPE["link_video"] + "\n", link=CONFIG_EQUIPE["link_video"])
 
     pdf.set_x(18)
-    pdf.set_font(pdf.font_family_main, "B", 9.1)
+    pdf.set_font(pdf.font_family_main, "B", 9.0)
     pdf.set_text_color(24, 58, 90)
-    pdf.write(5.0, "Fonte Oficial do Dataset (NYC TLC): ")
-    pdf.set_font(pdf.font_family_main, "U", 9.1)
+    pdf.write(4.8, "Fonte Oficial do Dataset (NYC TLC): ")
+    pdf.set_font(pdf.font_family_main, "U", 9.0)
     pdf.set_text_color(0, 86, 179)
-    pdf.write(5.0, CONFIG_EQUIPE["link_dataset"] + "\n", link=CONFIG_EQUIPE["link_dataset"])
+    pdf.write(4.8, CONFIG_EQUIPE["link_dataset"] + "\n", link=CONFIG_EQUIPE["link_dataset"])
 
-    pdf.set_y(76)
+    pdf.set_y(80)
 
     # ==========================================================================
     # SEÇÃO 1: CONTEXTUALIZAÇÃO, ORIGEM DOS DADOS E PROBLEMA DE NEGÓCIO

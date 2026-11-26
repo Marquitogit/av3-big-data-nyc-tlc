@@ -2,7 +2,7 @@
 03_analise_estatistica.py
 -------------------------
 Trabalho Avaliativo AV3 - Análises de Negócios com Uso de Big Data
-Autor: Marcos Henrique Silva Castro dos Santos
+Integrantes: Marcos Henrique Silva Castro dos Santos | Henrique Bastos Gomes | Marcelo Bastos Gomes
 
 Etapa 3: Análise Exploratória de Dados (EDA), Comparativo Pré vs. Pós-Limpeza,
 Testes de Hipóteses Paramétricos e Não-Paramétricos, Análise de Correlação

@@ -2,14 +2,17 @@
 
 > **Trabalho Avaliativo – AV3**  
 > **Disciplina:** Análises de Negócios com Uso de Big Data  
-> **Autor / Integrante:** Marcos Henrique Silva Castro dos Santos  
+> **Integrantes do Grupo:** Marcos Henrique Silva Castro dos Santos | Henrique Bastos Gomes | Marcelo Bastos Gomes  
 > **Entrega Principal:** [Relatório Técnico em PDF (`docs/Relatorio_AV3_Big_Data.pdf`)](docs/Relatorio_AV3_Big_Data.pdf)
 
 ---
 
-## 1. Identificação do Autor e Links de Entrega
+## 1. Integrantes do Grupo e Links de Entrega
 
-* **Autor / Integrante Responsável:** Marcos Henrique Silva Castro dos Santos
+* **Integrantes do Grupo:**
+  1. **Marcos Henrique Silva Castro dos Santos**
+  2. **Henrique Bastos Gomes**
+  3. **Marcelo Bastos Gomes**
 * **Repositório no GitHub (Acesso Público):** https://github.com/Marquitogit/av3-big-data-nyc-tlc
 * **Link do Vídeo de Apresentação (10 a 15 min – Acesso Público):** *(Atualizar em `src/04_gerar_relatorio_pdf.py` após gravar o vídeo)*
 * **Fonte Oficial do Dataset (NYC TLC):** https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page

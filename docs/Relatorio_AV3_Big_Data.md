@@ -4,8 +4,11 @@
 
 ---
 
-## Identificação do Autor e Links Obrigatórios
-* **Autor / Integrante Responsável:** Marcos Henrique Silva Castro dos Santos
+## Identificação do Grupo e Links Obrigatórios
+* **Integrantes do Grupo:**
+  1. Marcos Henrique Silva Castro dos Santos
+  2. Henrique Bastos Gomes
+  3. Marcelo Bastos Gomes
 * **Repositório no GitHub:** [https://github.com/Marquitogit/av3-big-data-nyc-tlc](https://github.com/Marquitogit/av3-big-data-nyc-tlc)
 * **Vídeo de Apresentação (10–15 min):** [https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI](https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI)
 * **Fonte Oficial do Dataset (NYC TLC):** [https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
