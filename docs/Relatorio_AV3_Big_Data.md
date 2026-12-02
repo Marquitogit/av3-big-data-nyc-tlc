@@ -10,7 +10,7 @@
   2. Henrique Bastos Gomes
   3. Marcelo Bastos Gomes
 * **Repositório no GitHub:** [https://github.com/Marquitogit/av3-big-data-nyc-tlc](https://github.com/Marquitogit/av3-big-data-nyc-tlc)
-* **Vídeo de Apresentação (10–15 min):** [https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI](https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI)
+* **Vídeo de Apresentação (10–15 min):** [https://youtu.be/IO-X9HIfhco](https://youtu.be/IO-X9HIfhco)
 * **Fonte Oficial do Dataset (NYC TLC):** [https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 
 ---

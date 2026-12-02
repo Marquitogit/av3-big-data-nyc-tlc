@@ -2,7 +2,8 @@
 ### Uma Investigação Estatística com Big Data (NYC TLC Green Taxi – 1º Semestre de 2024)
 
 **Disciplina:** Análises de Negócios com Uso de Big Data (AV3)  
-**Relatório Técnico Completo (PDF):** [`docs/Relatorio_AV3_Big_Data.pdf`](docs/Relatorio_AV3_Big_Data.pdf)
+**Relatório Técnico Completo (PDF):** [`docs/Relatorio_AV3_Big_Data.pdf`](docs/Relatorio_AV3_Big_Data.pdf)  
+**Vídeo de Apresentação (YouTube):** https://youtu.be/IO-X9HIfhco
 
 ---
 

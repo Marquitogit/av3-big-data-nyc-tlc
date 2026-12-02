@@ -29,7 +29,7 @@ CONFIG_EQUIPE = {
         "3. Marcelo Bastos Gomes",
     ],
     "link_github": "https://github.com/Marquitogit/av3-big-data-nyc-tlc",
-    "link_video": "https://youtu.be/INSIRA-O-LINK-DO-SEU-VIDEO-AQUI",
+    "link_video": "https://youtu.be/IO-X9HIfhco",
     "link_dataset": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
 }
 
